@@ -1,0 +1,30 @@
+INSERT INTO table(field1,feild2,...,fieldN)
+
+(BETWEEN -CLAUSE   BETWEEN 1-10 MEANS 1-9) 
+SELECT title, yr_released FROM album WHERE yr_released BETWEEN 1970 AND 1980 
+ORDER BY yr_released;
+
+(UPDATE METHOD)
+SELECT album (title, artist_id, bsnd_id, lable_id, yr_released)
+VALUES
+UPDATE album
+Set title = 'Kind of Blue',
+yr_released = 1959
+WHERE album_id = 2;
+
+(DELETE-CLAUSE)only delete if absolute necessity!!!!
+DELETE FROM album WHERE album_name_id = 4;
+
+(if you delete you have to reset auto increment)
+(AUTO INCREMENT RESET)
+SET @num :=0;
+UPDATE my_table Set id =@num := (@num + 1);
+ALTER TABLE my_table AUTO_INCREMENT = 1;
+
+SET @num :=0;
+UPDATE album SET album_id =@num := (@num =1);
+ALTER TABLE album AUTO_INCREMENT =1;
+
+to get all bands(* means all)
+Select * FROM band;
+
